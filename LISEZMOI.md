@@ -4,6 +4,8 @@
 
 Petit logiciel libre pour lire, modifier, corriger un PDF et le convertir en Word ou Excel.
 
+Documentation complète du projet (fonctions, architecture, historique, limites) : [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## Version en ligne (rien à installer)
 
 Ouvrez **https://lecteur-pdf-libre.vercel.app** dans votre navigateur (ordinateur, tablette ou téléphone).
